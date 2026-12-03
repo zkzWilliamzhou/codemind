@@ -1,6 +1,6 @@
 # codemind
 
-> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 0.1.0. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/codemind` is released.
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Source version is 0.1.0. Use the GitHub install command below until the scoped package `@zkz-william/codemind` is released.
 
 **Code intelligence engine. Understand, analyze, and transform codebases with AI-powered insights.**
 
