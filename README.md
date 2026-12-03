@@ -1,5 +1,7 @@
 # codemind
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/codemind` is released.
+
 **Code intelligence engine. Understand, analyze, and transform codebases with AI-powered insights.**
 
 ## 描述
@@ -16,7 +18,7 @@ codemind 通过静态分析和 AI 增强，提供代码库级别的智能理解�
 ## 安装
 
 ```bash
-pip install codemind
+pip install "git+https://github.com/zkzWilliamzhou/codemind.git"
 ```
 
 ## 使用
